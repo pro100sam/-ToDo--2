@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="js.js" defer></script>
+  </head>
+  <body>
+    <section class="wrapper">
+      <header>
+        <h1 class="header__title">TODO LIST</h1>
+        <section class="search">
+          <form action="" class="form">
+            <label for="form" class="form__label"
+              ><img src="img/search.png" alt="search"
+            /></label>
+            <input
+              type="text"
+              autocomplete="off"
+              id="form"
+              placeholder="Search note..."
+              checked
+            />
+          </form>
+          <div class="header__list">
+            <p class="header__p">All</p>
+            <img
+              class="header__closedMenu"
+              src="img/chevron-top.png"
+              alt="closedMenu"
+            />
+            <img
+              class="header__openedMenu"
+              src="img/chevron-down.png"
+              alt="openedMenu"
+            />
+
+            <ul class="header__ul">
+              <li class="all">All</li>
+              <li class="complete">Complete</li>
+              <li class="incomplete">Incomplete</li>
+            </ul>
+          </div>
+
+          <button class="header__button">
+            <img src="img/Vector.png" alt="dark-theme" />
+          </button>
+        </section>
+      </header>
+      <main>
+        <section class="main__manage">
+          <h3 class="main__total-tasks"></h3>
+          <h3 class="main__delete-all">Delete All</h3>
+        </section>
+        <section class="main__list">
+          <ul class="main__ul" id="ul"></ul>
+        </section>
+        <section class="main__empty-list">
+          <img
+            src="img/Detective-check-footprint 1.png"
+            alt="empty"
+            class="main__img"
+          />
+          <p class="main__p">Empty...</p>
+        </section>
+        <div class="undo">5 undo ⟲</div>
+        <button id="buttonNewNote" class="button__new-note">
+          <img src="img/cross.png" alt="cross" />
+        </button>
+      </main>
+    </section>
+    <div id="modal"></div>
+    <div id="newNote" class="new-note">
+      <h1 class="new-note__title">New Note</h1>
+      <input type="text" placeholder="New note..." class="new-note__input" />
+      <div class="new-note__buttons">
+        <button class="new-note__cancel">CANCEL</button>
+        <button class="new-note__apply">APPLY</button>
+      </div>
+    </div>
+  </body>
+</html>
